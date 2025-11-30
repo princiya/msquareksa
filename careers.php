@@ -48,7 +48,7 @@
   pride, and outstanding work ethic of the people we hire. M SQUARE offers many rewarding career opportunities
    throughout our organization.
 </p>
-<p>Salem Hayf Salem Al Saadi Cont. Est.</p>
+<p>Matrix Square Establishment.</p>
 
 
 <span class="form-submit"><a href="contact.php"><input name="submit" type="submit" id="submit" class="submit" value="Submit Resume">

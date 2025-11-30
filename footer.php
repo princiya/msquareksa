@@ -46,7 +46,7 @@
                     <div class="widget widget_text information">
                         <h3 class="widget-title">Contact Us</h3>
                         <div class="textwidget">
-                            <p><strong>Salem Hayf Salem Al Saadi Cont. Est.</strong></p>
+                            <p><strong>Matrix Square Establishment.</strong></p>
                            <!-- <p>
                             <i class="fa fa-location-arrow"></i> Prosource Freight &amp; Logistics<br>
                                 <i class="fa fa-phone"></i>  00966 (013) 832 6622<br>

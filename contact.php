@@ -47,7 +47,7 @@
                         
                          <p>
                             <p>
-                             <b>Salem Hayf Salem Al Saadi Cont. Est.</b><br/>
+                             <b>Matrix Square Establishment.</b><br/>
 
                               Al jubail 35518, Kingdom of Saudi Arabia.<br/> 
                             </p>
